@@ -177,31 +177,29 @@ def render(data, out_path):
     d.rectangle([44, 44, W - 45, H - 45], outline=0, width=1)
 
     center(76, "%s %s" % (data["date"], data["weekday"]), f(SANS_B, 58))
-    d.line([90, 166, W - 90, 166], fill=0, width=3)
+    d.line([110, 166, W - 110, 166], fill=0, width=3)
 
     for i, city in enumerate(data["cities"][:2]):
         cx = 305 if i == 0 else 775
-        c_at(cx, 198, city["name"], f(SANS_B, 54))
-        icon(city.get("condition", ""), cx - 100, 345, 0.9)
-        d.text((cx + 5, 272), str(city["temp"]), font=f(SANS_B, 112), fill=0)
-        c_at(cx, 428, city.get("condition", ""), f(SANS_B, 44))
-        c_at(cx, 492, "최고 %s · 최저 %s" % (city["high"], city["low"]),
+        c_at(cx, 196, city["name"], f(SANS_B, 54))
+        icon(city.get("condition", ""), cx - 100, 332, 0.75)
+        d.text((cx + 5, 262), str(city["temp"]), font=f(SANS_B, 112), fill=0)
+        c_at(cx, 424, "최고 %s · 최저 %s" % (city["high"], city["low"]),
              f(SANS, 35), 70)
-        if city.get("note1"):
-            c_at(cx, 552, city["note1"], f(SANS_B, 36))
-        if city.get("note2"):
-            c_at(cx, 602, city["note2"], f(SANS_B, 36))
-    d.line([W // 2, 210, W // 2, 650], fill=100, width=2)
-    d.line([90, 676, W - 90, 676], fill=0, width=3)
+        note = city.get("note") or city.get("note2") or city.get("note1")
+        if note:
+            c_at(cx, 484, note, f(SANS_B, 34))
+    d.line([W // 2, 210, W // 2, 548], fill=100, width=2)
+    d.line([110, 574, W - 110, 574], fill=0, width=3)
 
     qy = H - 238  # quote block top rule (same as v5)
 
-    y = 696
-    d.text((90, y), "오늘의 브리핑", font=f(SANS_B, 44), fill=0)
+    y = 606
+    d.text((110, y), "오늘의 브리핑", font=f(SANS_B, 44), fill=0)
     y += 64
-    d.text((90, y), "주요", font=f(SANS_B, 36), fill=0)
-    for line in wrap(data["main_news"], f(SANS, 40), 785, 2):
-        d.text((205, y), line, font=f(SANS, 40), fill=0)
+    d.text((110, y), "주요", font=f(SANS_B, 36), fill=0)
+    for line in wrap(data["main_news"], f(SANS, 40), 745, 2):
+        d.text((225, y), line, font=f(SANS, 40), fill=0)
         y += 50
     y += 12
 
@@ -211,22 +209,25 @@ def render(data, out_path):
         v, ch = item["value"], item["change"]
         return "%s %s원 %s원" % (label, format(v, ",.1f"), format(ch, "+,.1f"))
 
-    d.text((90, y), "경제", font=f(SANS_B, 36), fill=0)
-    d.text((205, y), fx_line("원·달러(1달러)", fx["usd"]),
+    d.text((110, y), "경제", font=f(SANS_B, 36), fill=0)
+    d.text((225, y), fx_line("원·달러(1달러)", fx["usd"]),
            font=f(SANS_B, 38), fill=0)
     y += 50
-    d.text((205, y), fx_line("원·엔(100엔)", fx["jpy100"]),
+    d.text((225, y), fx_line("원·엔(100엔)", fx["jpy100"]),
            font=f(SANS_B, 38), fill=0)
     y += 50
-    d.text((205, y), "%s %s 기준 · 전일 대비" % (fx.get("base_date", ""),
+    d.text((225, y), "%s %s 기준 · 전일 대비" % (fx.get("base_date", ""),
            fx.get("source", "하나은행 고시")), font=f(SANS, 30), fill=70)
     y += 44
     stock = data.get("stock")
     if stock:
-        d.text((205, y), "%s $%s · 전일 대비 %+.2f%% · 미국 %s 종가" % (
+        d.text((225, y), "%s $%s (%+.2f%%)" % (
             stock["name"], format(stock["close"], ",.2f"),
-            stock["change_pct"], stock["date"]), font=f(SANS_B, 30), fill=0)
+            stock["change_pct"]), font=f(SANS_B, 36), fill=0)
         y += 48
+        d.text((225, y), "미국 %s 정규장 종가" % stock["date"],
+               font=f(SANS, 28), fill=70)
+        y += 42
     y += 10
 
     # headlines: fit whatever lines remain above the quote block
@@ -237,13 +238,13 @@ def render(data, out_path):
         # reserve at least one line for each later headline
         reserve = (len(headlines) - idx - 1) * (line_h + gap)
         max_lines = max(1, min(2, int((remaining - reserve) // line_h)))
-        d.text((90, y), "·", font=f(SANS_B, 36), fill=0)
-        for line in wrap(h, f(SANS, 34), 850, max_lines):
-            d.text((140, y), line, font=f(SANS, 34), fill=0)
+        d.text((110, y), "·", font=f(SANS_B, 36), fill=0)
+        for line in wrap(h, f(SANS, 34), 810, max_lines):
+            d.text((160, y), line, font=f(SANS, 34), fill=0)
             y += line_h
         y += gap
 
-    d.line([90, qy, W - 90, qy], fill=100, width=2)
+    d.line([110, qy, W - 110, qy], fill=100, width=2)
     center(qy + 24, "오늘의 한 문장", f(SANS_B, 28), 100)
     q = data["quote"]
     qlines = wrap(q["text"], f(SERIF_B, 34), 900, 2)
