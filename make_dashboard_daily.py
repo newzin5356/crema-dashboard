@@ -195,54 +195,44 @@ def render(data, out_path):
     qy = H - 238  # quote block top rule (same as v5)
 
     y = 606
-    d.text((110, y), "오늘의 브리핑", font=f(SANS_B, 44), fill=0)
-    y += 64
-    d.text((110, y), "주요", font=f(SANS_B, 36), fill=0)
-    for line in wrap(data["main_news"], f(SANS, 40), 745, 2):
-        d.text((225, y), line, font=f(SANS, 40), fill=0)
-        y += 50
-    y += 12
+    d.text((110, y), "오늘의 뉴스", font=f(SANS_B, 42), fill=0)
+    y += 62
+    for line in wrap(data["main_news"], f(SANS_B, 40), 860, 2):
+        d.text((110, y), line, font=f(SANS_B, 40), fill=0)
+        y += 52
+    y += 10
+    headlines = [h for h in data.get("headlines", []) if h][:2]
+    for h in headlines:
+        d.text((110, y), "·", font=f(SANS_B, 34), fill=0)
+        for line in wrap(h, f(SANS, 34), 810, 2):
+            d.text((160, y), line, font=f(SANS, 34), fill=0)
+            y += 46
+        y += 12
+    y += 6
+    d.line([110, y, W - 110, y], fill=120, width=2)
+    y += 26
+    d.text((110, y), "경제", font=f(SANS_B, 36), fill=0)
+    y += 54
 
     fx = data["fx"]
+    fx_date = fx.get("date_short", "")
 
-    def fx_line(label, item):
-        v, ch = item["value"], item["change"]
-        return "%s %s원 %s원" % (label, format(v, ",.1f"), format(ch, "+,.1f"))
+    def mixed_line(x, y, regular, bold, size=34):
+        d.text((x, y), regular, font=f(SANS, size), fill=0)
+        w = d.textlength(regular, font=f(SANS, size))
+        d.text((x + w, y), bold, font=f(SANS_B, size), fill=0)
 
-    d.text((110, y), "경제", font=f(SANS_B, 36), fill=0)
-    d.text((225, y), fx_line("원·달러(1달러)", fx["usd"]),
-           font=f(SANS_B, 38), fill=0)
-    y += 50
-    d.text((225, y), fx_line("원·엔(100엔)", fx["jpy100"]),
-           font=f(SANS_B, 38), fill=0)
-    y += 50
-    d.text((225, y), "%s %s 기준 · 전일 대비" % (fx.get("base_date", ""),
-           fx.get("source", "하나은행 고시")), font=f(SANS, 30), fill=70)
-    y += 44
+    for label, item in (("원·달러(1달러) ", fx["usd"]),
+                        ("원·엔(100엔) ", fx["jpy100"])):
+        mixed_line(110, y, label, "%s원 %s원 (%s)" % (
+            format(item["value"], ",.1f"), format(item["change"], "+,.1f"),
+            fx_date))
+        y += 48
     stock = data.get("stock")
     if stock:
-        d.text((225, y), "%s $%s (%+.2f%%)" % (
-            stock["name"], format(stock["close"], ",.2f"),
-            stock["change_pct"]), font=f(SANS_B, 36), fill=0)
+        mixed_line(110, y, "세레브라스 ", "$%s (%+.2f%%) (미국 %s)" % (
+            format(stock["close"], ",.2f"), stock["change_pct"], stock["date"]))
         y += 48
-        d.text((225, y), "미국 %s 정규장 종가" % stock["date"],
-               font=f(SANS, 28), fill=70)
-        y += 42
-    y += 10
-
-    # headlines: fit whatever lines remain above the quote block
-    headlines = [h for h in data.get("headlines", []) if h][:2]
-    line_h, gap = 46, 14
-    for idx, h in enumerate(headlines):
-        remaining = qy - 16 - y
-        # reserve at least one line for each later headline
-        reserve = (len(headlines) - idx - 1) * (line_h + gap)
-        max_lines = max(1, min(2, int((remaining - reserve) // line_h)))
-        d.text((110, y), "·", font=f(SANS_B, 36), fill=0)
-        for line in wrap(h, f(SANS, 34), 810, max_lines):
-            d.text((160, y), line, font=f(SANS, 34), fill=0)
-            y += line_h
-        y += gap
 
     d.line([110, qy, W - 110, qy], fill=100, width=2)
     center(qy + 24, "오늘의 한 문장", f(SANS_B, 28), 100)
