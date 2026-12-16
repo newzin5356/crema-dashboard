@@ -208,6 +208,7 @@ def fetch_fx(now):
     # posted rate (전일 대비), verified against 2026-12-15/16 values.
     return {"usd": fx["usd"], "jpy100": fx["jpy100"],
             "base_date": "%d월 %d일" % (base_date.month, base_date.day),
+            "date_short": "%d/%d" % (base_date.month, base_date.day),
             "source": "하나은행 고시",
             "is_today": fx["base_date_iso"] == now.strftime("%Y-%m-%d")}
 
