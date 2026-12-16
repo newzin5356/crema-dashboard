@@ -196,43 +196,47 @@ def render(data, out_path):
 
     y = 606
     d.text((110, y), "오늘의 뉴스", font=f(SANS_B, 42), fill=0)
-    y += 62
-    for line in wrap(data["main_news"], f(SANS_B, 40), 860, 2):
-        d.text((110, y), line, font=f(SANS_B, 40), fill=0)
-        y += 52
-    y += 10
-    headlines = [h for h in data.get("headlines", []) if h][:2]
-    for h in headlines:
-        d.text((110, y), "·", font=f(SANS_B, 34), fill=0)
-        for line in wrap(h, f(SANS, 34), 810, 2):
-            d.text((160, y), line, font=f(SANS, 34), fill=0)
-            y += 46
-        y += 12
-    y += 6
+    y += 66
+
+    def one_line(text, font, max_width):
+        if d.textlength(text, font=font) <= max_width:
+            return text
+        while text and d.textlength(text + "…", font=font) > max_width:
+            text = text[:-1]
+        return text.rstrip() + "…"
+
+    d.text((110, y), one_line(data["main_news"], f(SANS_B, 40), 860),
+           font=f(SANS_B, 40), fill=0)
+    y += 60
+    for h in [h for h in data.get("headlines", []) if h][:1]:
+        d.text((110, y), one_line(h, f(SANS, 36), 860),
+               font=f(SANS, 36), fill=0)
+        y += 56
+    y += 14
     d.line([110, y, W - 110, y], fill=120, width=2)
-    y += 26
+    y += 28
     d.text((110, y), "경제", font=f(SANS_B, 36), fill=0)
-    y += 54
+    y += 58
 
     fx = data["fx"]
-    fx_date = fx.get("date_short", "")
-
-    def mixed_line(x, y, regular, bold, size=34):
-        d.text((x, y), regular, font=f(SANS, size), fill=0)
-        w = d.textlength(regular, font=f(SANS, size))
-        d.text((x + w, y), bold, font=f(SANS_B, size), fill=0)
-
-    for label, item in (("원·달러(1달러) ", fx["usd"]),
-                        ("원·엔(100엔) ", fx["jpy100"])):
-        mixed_line(110, y, label, "%s원 %s원 (%s)" % (
-            format(item["value"], ",.1f"), format(item["change"], "+,.1f"),
-            fx_date))
-        y += 48
+    fx_date = "(%s)" % fx.get("date_short", "")
+    rows = [("원·달러(1달러)", "%s원" % format(fx["usd"]["value"], ",.1f"),
+             "%s원" % format(fx["usd"]["change"], "+,.1f"), fx_date),
+            ("원·엔(100엔)", "%s원" % format(fx["jpy100"]["value"], ",.1f"),
+             "%s원" % format(fx["jpy100"]["change"], "+,.1f"), fx_date)]
     stock = data.get("stock")
     if stock:
-        mixed_line(110, y, "세레브라스 ", "$%s (%+.2f%%) (미국 %s)" % (
-            format(stock["close"], ",.2f"), stock["change_pct"], stock["date"]))
-        y += 48
+        rows.append(("세레브라스", "$%s" % format(stock["close"], ",.2f"),
+                     "%+.2f%%" % stock["change_pct"],
+                     "(미국 %s)" % stock["date"]))
+    for name, price, change, date in rows:
+        d.text((110, y), name, font=f(SANS, 34), fill=0)
+        pw = d.textlength(price, font=f(SANS_B, 34))
+        d.text((660 - pw, y), price, font=f(SANS_B, 34), fill=0)
+        d.text((684, y), change, font=f(SANS, 34), fill=0)
+        dw = d.textlength(date, font=f(SANS, 26))
+        d.text((970 - dw, y + 6), date, font=f(SANS, 26), fill=40)
+        y += 52
 
     d.line([110, qy, W - 110, qy], fill=100, width=2)
     center(qy + 24, "오늘의 한 문장", f(SANS_B, 28), 100)

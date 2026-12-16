@@ -135,6 +135,22 @@ SKIP_PREFIXES = ("[표]", "[인사]", "[부고]", "[게시판]", "[동정]", "[�
                  "[포토]", "[그래픽]", "[날씨]")
 
 
+def shorten(title, limit=34):
+    """Shorten a headline to one dashboard line, keeping the meaning."""
+    t = re.sub(r"\(종합\)$", "", title).strip()
+    t = t.replace('"', "").replace("'", "‘", 1)
+    if "'" in t:
+        t = t.replace("'", "’", 1)
+    t = re.sub(r"^\[[^\]]+\]\s*", "", t)
+    if len(t) <= 26:
+        return t
+    for sep in ("…", "·", "—", ","):
+        head = t.split(sep)[0].strip()
+        if 12 <= len(head) <= limit:
+            return head
+    return t[:limit].rstrip() + "…"
+
+
 def fetch_news():
     root = ET.fromstring(http_get("https://www.yna.co.kr/rss/news.xml"))
     titles, seen = [], set()
@@ -149,25 +165,26 @@ def fetch_news():
             continue
         seen.add(title)
         titles.append(title)
-    if len(titles) < 3:
+    if len(titles) < 2:
         raise RuntimeError("news: only %d usable headlines" % len(titles))
-    # Main slot: prefer a substantial national story over local incidents.
+    # Main slot: prefer a substantial national story, but keep it short
+    # enough for one dashboard line.
     def score(t):
         s = 0
         if t.endswith("(종합)"):
             s += 3
-        for kw in ("대통령", "정부", "국회", "경제", "코스피", "환율", "금리",
-                   "정상회담", "장관", "법원", "헌재", "선거"):
+        for kw in ("대통령", "정부", "국회", "정상회담", "헌재", "선거", "총리"):
             if kw in t:
                 s += 2
         for kw in ("누출", "산사태", "화재", "사고", "실종", "방제", "통제"):
             if kw in t:
                 s -= 3
+        if len(t) > 34:
+            s -= (len(t) - 34) // 6
         return s
     main = max(titles[:30], key=score)
-    rest = [t for t in titles if t != main][:2]
-    clean = lambda t: re.sub(r"\(종합\)$", "", t).strip()
-    return clean(main), [clean(t) for t in rest]
+    rest = [t for t in titles if t != main][:1]
+    return shorten(main), [shorten(t) for t in rest]
 
 
 # ---------------------------------------------------------------- FX
