@@ -100,11 +100,11 @@ def city_weather(name, data, now):
         if first[0] <= now.hour:
             note1 = "지금 %s 오고 있어요" % first[1]
         else:
-            note1 = "%d시에 %s 시작돼요" % (first[0], first[1])
+            note1 = "%d~%d시부터 %s 전망" % (first[0], first[0] + 1, first[1])
         if strongest[0] != first[0] and (strongest[3] > 0 or strongest[2] >= 60):
-            note2 = "%d시에 가장 강해요" % strongest[0]
+            note2 = "%d~%d시 %s 가장 강할 전망" % (strongest[0], strongest[0] + 1, first[1])
         elif rain[-1][0] > first[0]:
-            note2 = "%d시쯤 그쳐요" % min(rain[-1][0] + 1, 24)
+            note2 = "%d~%d시쯤 그칠 전망" % (rain[-1][0], min(rain[-1][0] + 1, 24))
         else:
             note2 = "우산 챙기세요"
     elif rain:
@@ -208,10 +208,51 @@ def fetch_fx(now):
         with open(fx_path, encoding="utf-8") as fh:
             fx = json.load(fh)
     base_date = datetime.strptime(fx["base_date_iso"], "%Y-%m-%d")
+    # Naver 하나은행 고시: fluctuations is vs the previous day's final
+    # posted rate (전일 대비), verified against 2026-12-15/16 values.
     return {"usd": fx["usd"], "jpy100": fx["jpy100"],
             "base_date": "%d월 %d일" % (base_date.month, base_date.day),
+            "source": "하나은행 고시",
             "is_today": fx["base_date_iso"] == now.strftime("%Y-%m-%d")}
 
+
+
+# ---------------------------------------------------------------- stock
+def fetch_stock(now):
+    """Cerebras (CBRS) regular-session close from Nasdaq historical rows.
+
+    Returns dict or None (line omitted) — never fails the dashboard.
+    Last good values are kept in data/stock.json as a fallback.
+    """
+    path = os.path.join(ROOT, "data", "stock.json")
+    try:
+        from datetime import date, timedelta as td
+        frm = (now.date() - td(days=14)).isoformat()
+        url = ("https://api.nasdaq.com/api/quote/CBRS/historical"
+               "?assetclass=stocks&fromdate=%s&limit=9999" % frm)
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+            "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        rows = data["data"]["tradesTable"]["rows"]
+        if len(rows) < 2:
+            raise RuntimeError("not enough CBRS rows")
+        close = float(rows[0]["close"].replace("$", "").replace(",", ""))
+        prev = float(rows[1]["close"].replace("$", "").replace(",", ""))
+        m, d, _y = rows[0]["date"].split("/")
+        stock = {"name": "세레브라스", "close": close,
+                 "change_pct": (close - prev) / prev * 100.0,
+                 "date": "%d/%d" % (int(m), int(d))}
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(stock, fh, ensure_ascii=False, indent=1)
+        return stock
+    except Exception:
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as fh:
+                return json.load(fh)
+        return None
 
 # ---------------------------------------------------------------- quote
 def pick_quote(now):
@@ -242,6 +283,8 @@ def build(now, fixture=None):
         "main_news": main_news,
         "headlines": headlines,
         "fx": fetch_fx(now),
+        "stock": fetch_stock(now),
+        "generated": "%d/%d %02d:%02d 기준" % (now.month, now.day, now.hour, now.minute),
         "quote": pick_quote(now),
     }
     return data, hourly_all
