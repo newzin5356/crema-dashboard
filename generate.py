@@ -97,25 +97,22 @@ def city_weather(name, data, now):
     if upcoming:
         first = upcoming[0]
         strongest = max(upcoming, key=lambda r: (r[3], r[2]))
-        if first[0] <= now.hour:
-            note1 = "지금 %s 오고 있어요" % first[1]
+        if strongest[0] > now.hour and (strongest[3] > 0 or strongest[2] >= 60):
+            note = "%d~%d시 %s 가장 강할 전망" % (strongest[0], strongest[0] + 1, first[1])
+        elif first[0] > now.hour:
+            note = "%d~%d시부터 %s 전망" % (first[0], first[0] + 1, first[1])
+        elif rain[-1][0] > now.hour:
+            note = "지금 %s, %d~%d시쯤 그칠 전망" % (first[1], rain[-1][0],
+                                                  min(rain[-1][0] + 1, 24))
         else:
-            note1 = "%d~%d시부터 %s 전망" % (first[0], first[0] + 1, first[1])
-        if strongest[0] != first[0] and (strongest[3] > 0 or strongest[2] >= 60):
-            note2 = "%d~%d시 %s 가장 강할 전망" % (strongest[0], strongest[0] + 1, first[1])
-        elif rain[-1][0] > first[0]:
-            note2 = "%d~%d시쯤 그칠 전망" % (rain[-1][0], min(rain[-1][0] + 1, 24))
-        else:
-            note2 = "우산 챙기세요"
+            note = "지금 %s 오고 있어요" % first[1]
     elif rain:
-        note1 = "%s는 지나갔어요" % rain[0][1]
-        note2 = "우산은 접어도 돼요"
+        note = "%s는 지나갔어요" % rain[0][1]
     else:
         afternoon = [i for i in idx if 12 <= int(times[i][11:13]) <= 18]
         sky = WMO.get(hourly["weather_code"][afternoon[len(afternoon) // 2]],
                       "맑음") if afternoon else WMO.get(code, "맑음")
-        note1 = "비 소식 없어요"
-        note2 = "오후엔 %s" % sky
+        note = "비 소식 없어요 · 오후 %s" % sky
 
     city = {
         "name": name,
@@ -123,8 +120,7 @@ def city_weather(name, data, now):
         "condition": WMO.get(code, "흐림"),
         "high": "%d°" % round(float(tmx)),
         "low": "%d°" % round(float(tmn)),
-        "note1": note1,
-        "note2": note2,
+        "note": note,
     }
     hourly_out = [{"hour": int(times[i][11:13]),
                    "weather_code": hourly["weather_code"][i],
