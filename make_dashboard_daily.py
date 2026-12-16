@@ -209,9 +209,7 @@ def render(data, out_path):
 
     def fx_line(label, item):
         v, ch = item["value"], item["change"]
-        arrow = "↑" if ch > 0 else ("↓" if ch < 0 else "→")
-        return "%s %s원 %s%s" % (label, format(v, ",.1f"), arrow,
-                                 format(abs(ch), ",.1f"))
+        return "%s %s원 %s원" % (label, format(v, ",.1f"), format(ch, "+,.1f"))
 
     d.text((90, y), "경제", font=f(SANS_B, 36), fill=0)
     d.text((205, y), fx_line("원·달러(1달러)", fx["usd"]),
@@ -220,11 +218,16 @@ def render(data, out_path):
     d.text((205, y), fx_line("원·엔(100엔)", fx["jpy100"]),
            font=f(SANS_B, 38), fill=0)
     y += 50
-    if not fx.get("is_today", True):
-        d.text((205, y), "%s 발표 기준" % fx.get("base_date", ""),
-               font=f(SANS, 30), fill=70)
-        y += 42
-    y += 14
+    d.text((205, y), "%s %s 기준 · 전일 대비" % (fx.get("base_date", ""),
+           fx.get("source", "하나은행 고시")), font=f(SANS, 30), fill=70)
+    y += 44
+    stock = data.get("stock")
+    if stock:
+        d.text((205, y), "%s $%s · 전일 대비 %+.2f%% · 미국 %s 종가" % (
+            stock["name"], format(stock["close"], ",.2f"),
+            stock["change_pct"], stock["date"]), font=f(SANS_B, 30), fill=0)
+        y += 48
+    y += 10
 
     # headlines: fit whatever lines remain above the quote block
     headlines = [h for h in data.get("headlines", []) if h][:2]
@@ -248,8 +251,10 @@ def render(data, out_path):
     for line in qlines:
         center(qy2, line, f(SERIF_B, 34))
         qy2 += 44
-    center(qy + 122 if len(qlines) == 1 else qy2 + 2,
+    center(qy + 112 if len(qlines) == 1 else qy2 + 2,
            q["attribution"], f(SANS, 28), 70)
+    if data.get("generated"):
+        center(H - 78, data["generated"], f(SANS, 23), 110)
 
     img.save(out_path)
     return out_path
