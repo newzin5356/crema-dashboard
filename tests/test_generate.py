@@ -42,8 +42,7 @@ def main():
 
     city, hourly = g.city_weather("창원", fixture, now)
     print("fixture city:", city)
-    assert city["note1"] == "15~16시부터 비 전망", city
-    assert city["note2"] == "18~19시 비 가장 강할 전망", city
+    assert city["note"] == "18~19시 비 가장 강할 전망", city
     assert city["high"] == "13°" and city["low"] == "6°" and city["temp"] == "8°"
     assert len(hourly) == 24
 
