@@ -192,11 +192,11 @@ def render(data, out_path):
     d.line([W // 2, 210, W // 2, 548], fill=100, width=2)
     d.line([110, 574, W - 110, 574], fill=0, width=3)
 
-    qy = H - 238  # quote block top rule (same as v5)
+    qy = H - 252  # quote block top rule (same as v5)
 
     y = 606
     d.text((110, y), "오늘의 뉴스", font=f(SANS_B, 42), fill=0)
-    y += 66
+    y += 72
 
     def one_line(text, font, max_width):
         if d.textlength(text, font=font) <= max_width:
@@ -207,16 +207,16 @@ def render(data, out_path):
 
     d.text((110, y), one_line(data["main_news"], f(SANS_B, 40), 860),
            font=f(SANS_B, 40), fill=0)
-    y += 60
+    y += 66
     for h in [h for h in data.get("headlines", []) if h][:2]:
         d.text((110, y), one_line(h, f(SANS, 36), 860),
                font=f(SANS, 36), fill=0)
-        y += 56
-    y += 14
+        y += 62
+    y += 20
     d.line([110, y, W - 110, y], fill=120, width=2)
-    y += 28
+    y += 34
     d.text((110, y), "경제", font=f(SANS_B, 36), fill=0)
-    y += 58
+    y += 66
 
     fx = data["fx"]
     fx_date = "(%s)" % fx.get("date_short", "")
@@ -236,7 +236,7 @@ def render(data, out_path):
         d.text((684, y), change, font=f(SANS, 34), fill=0)
         dw = d.textlength(date, font=f(SANS, 26))
         d.text((970 - dw, y + 6), date, font=f(SANS, 26), fill=40)
-        y += 52
+        y += 64
 
     d.line([110, qy, W - 110, qy], fill=100, width=2)
     center(qy + 24, "오늘의 한 문장", f(SANS_B, 28), 100)
