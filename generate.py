@@ -165,7 +165,7 @@ def fetch_news():
             continue
         seen.add(title)
         titles.append(title)
-    if len(titles) < 2:
+    if len(titles) < 3:
         raise RuntimeError("news: only %d usable headlines" % len(titles))
     # Main slot: prefer a substantial national story, but keep it short
     # enough for one dashboard line.
@@ -183,7 +183,7 @@ def fetch_news():
             s -= (len(t) - 34) // 6
         return s
     main = max(titles[:30], key=score)
-    rest = [t for t in titles if t != main][:1]
+    rest = [t for t in titles if t != main][:2]
     return shorten(main), [shorten(t) for t in rest]
 
 

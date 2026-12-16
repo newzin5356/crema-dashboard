@@ -56,7 +56,7 @@ def main():
 
     main_news, headlines = g.fetch_news()
     print("news:", main_news, "/", headlines)
-    assert main_news and len(headlines) == 1
+    assert main_news and len(headlines) == 2
 
     q = g.pick_quote(now)
     assert q["text"] and q["attribution"]

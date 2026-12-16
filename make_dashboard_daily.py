@@ -208,7 +208,7 @@ def render(data, out_path):
     d.text((110, y), one_line(data["main_news"], f(SANS_B, 40), 860),
            font=f(SANS_B, 40), fill=0)
     y += 60
-    for h in [h for h in data.get("headlines", []) if h][:1]:
+    for h in [h for h in data.get("headlines", []) if h][:2]:
         d.text((110, y), one_line(h, f(SANS, 36), 860),
                font=f(SANS, 36), fill=0)
         y += 56
