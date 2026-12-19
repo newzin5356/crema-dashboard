@@ -5,25 +5,25 @@
   "cities": [
    {
     "name": "창원",
-    "temp": "6°",
-    "condition": "맑음",
+    "temp": "2°",
+    "condition": "구름많음",
     "high": "7°",
-    "low": "-1°",
+    "low": "0°",
     "note": "비 소식 없어요 · 오후 맑음"
    },
    {
     "name": "거제",
-    "temp": "6°",
+    "temp": "5°",
     "condition": "맑음",
     "high": "7°",
-    "low": "1°",
+    "low": "2°",
     "note": "비 소식 없어요 · 오후 맑음"
    }
   ],
-  "main_news": "고교생 무분별한 탄핵 방지제도 필요한가",
+  "main_news": "‘4명 두 자릿수 득점’ 현대캐피탈, KB손보 꺾고 1위 탈환",
   "headlines": [
-   "프랑스, 민법에 ‘부부간 성관계 의무 없다’ 명문화",
-   "교통사고로 음주운전 들통나자 되레 신고자 협박한 60대 철창행"
+   "서울 신도림동 오피스텔 1층 상가서 불",
+   "19일"
   ],
   "fx": {
    "usd": {
@@ -45,7 +45,7 @@
    "change_pct": 0.7208480565371097,
    "date": "12/18"
   },
-  "generated": "12/19 13:19 기준",
+  "generated": "12/19 19:08 기준",
   "quote": {
    "text": "마음이 가벼운 자는 어디든 갈 수 있다.",
    "attribution": "— 라틴 속담"
@@ -121,84 +121,84 @@
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 0.9
+    "tmp": 1.0
    },
    {
     "hour": 10,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.2
+    "tmp": 2.4
    },
    {
     "hour": 11,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 3.6
+    "tmp": 3.8
    },
    {
     "hour": 12,
-    "weather_code": 1,
+    "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.9
+    "tmp": 5.2
    },
    {
     "hour": 13,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.1
+    "tmp": 6.3
    },
    {
     "hour": 14,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.7
+    "tmp": 7.0
    },
    {
     "hour": 15,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.7
+    "tmp": 7.1
    },
    {
     "hour": 16,
-    "weather_code": 0,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.8
+    "tmp": 6.1
    },
    {
     "hour": 17,
     "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.3
+    "tmp": 4.7
    },
    {
     "hour": 18,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.8
+    "tmp": 3.2
    },
    {
     "hour": 19,
     "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.0
+    "tmp": 2.3
    },
    {
     "hour": 20,
-    "weather_code": 3,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 1.5
+    "tmp": 1.6
    },
    {
     "hour": 21,
@@ -209,17 +209,17 @@
    },
    {
     "hour": 22,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 0.3
+    "tmp": 0.7
    },
    {
     "hour": 23,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": -0.3
+    "tmp": 0.1
    }
   ],
   "거제": [
@@ -288,110 +288,110 @@
    },
    {
     "hour": 9,
-    "weather_code": 2,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 2.7
-   },
-   {
-    "hour": 10,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 3.3
-   },
-   {
-    "hour": 11,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 4.3
-   },
-   {
-    "hour": 12,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 5.4
-   },
-   {
-    "hour": 13,
-    "weather_code": 0,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 6.0
-   },
-   {
-    "hour": 14,
-    "weather_code": 0,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 6.4
-   },
-   {
-    "hour": 15,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 6.6
-   },
-   {
-    "hour": 16,
-    "weather_code": 0,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 6.3
-   },
-   {
-    "hour": 17,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 5.7
-   },
-   {
-    "hour": 18,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 5.0
-   },
-   {
-    "hour": 19,
-    "weather_code": 2,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 4.4
-   },
-   {
-    "hour": 20,
-    "weather_code": 2,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 3.6
-   },
-   {
-    "hour": 21,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
     "tmp": 2.8
    },
    {
-    "hour": 22,
+    "hour": 10,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.1
+    "tmp": 3.4
+   },
+   {
+    "hour": 11,
+    "weather_code": 1,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.4
+   },
+   {
+    "hour": 12,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.7
+   },
+   {
+    "hour": 13,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.4
+   },
+   {
+    "hour": 14,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.8
+   },
+   {
+    "hour": 15,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.9
+   },
+   {
+    "hour": 16,
+    "weather_code": 1,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.6
+   },
+   {
+    "hour": 17,
+    "weather_code": 1,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.0
+   },
+   {
+    "hour": 18,
+    "weather_code": 1,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.4
+   },
+   {
+    "hour": 19,
+    "weather_code": 1,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.8
+   },
+   {
+    "hour": 20,
+    "weather_code": 1,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 3.7
+   },
+   {
+    "hour": 21,
+    "weather_code": 2,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 3.0
+   },
+   {
+    "hour": 22,
+    "weather_code": 2,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 2.6
    },
    {
     "hour": 23,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 1.7
+    "tmp": 2.0
    }
   ]
  },
- "generated_at": "2026-12-19T13:19:24.463155+09:00"
+ "generated_at": "2026-12-19T19:08:44.186017+09:00"
 }
