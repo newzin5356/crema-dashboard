@@ -1,0 +1,397 @@
+{
+ "dashboard": {
+  "date": "2026년 12월 21일",
+  "weekday": "월요일",
+  "cities": [
+   {
+    "name": "창원",
+    "temp": "0°",
+    "condition": "맑음",
+    "high": "7°",
+    "low": "-1°",
+    "note": "비는 지나갔어요"
+   },
+   {
+    "name": "거제",
+    "temp": "2°",
+    "condition": "맑음",
+    "high": "7°",
+    "low": "2°",
+    "note": "지금 비 오고 있어요"
+   }
+  ],
+  "main_news": "보성 오봉산서 산불…2시간여 만에 진화",
+  "headlines": [
+   "정점식, 개혁신당과 청와대앞 회견·시위",
+   "與윤리심판원, 오늘 ‘당원권 정지 2년’ 최민희 재심"
+  ],
+  "fx": {
+   "usd": {
+    "value": 1345.0,
+    "change": 3.2
+   },
+   "jpy100": {
+    "value": 831.25,
+    "change": 0.83
+   },
+   "base_date": "12월 19일",
+   "date_short": "12/19",
+   "source": "하나은행 고시",
+   "is_today": false
+  },
+  "stock": {
+   "name": "세레브라스",
+   "close": 142.52,
+   "change_pct": 0.7208480565371097,
+   "date": "12/18"
+  },
+  "generated": "12/21 05:15 기준",
+  "quote": {
+   "text": "작은 친절도 결코 헛되지 않는다.",
+   "attribution": "— 이솝"
+  }
+ },
+ "hourly_rain_forecast": {
+  "창원": [
+   {
+    "hour": 0,
+    "weather_code": 61,
+    "pop": 98,
+    "precipitation_mm": 1.6,
+    "tmp": 0.6
+   },
+   {
+    "hour": 1,
+    "weather_code": 61,
+    "pop": 100,
+    "precipitation_mm": 1.8,
+    "tmp": 0.5
+   },
+   {
+    "hour": 2,
+    "weather_code": 55,
+    "pop": 100,
+    "precipitation_mm": 1.0,
+    "tmp": 0.4
+   },
+   {
+    "hour": 3,
+    "weather_code": 51,
+    "pop": 98,
+    "precipitation_mm": 0.3,
+    "tmp": 0.3
+   },
+   {
+    "hour": 4,
+    "weather_code": 51,
+    "pop": 81,
+    "precipitation_mm": 0.1,
+    "tmp": 0.3
+   },
+   {
+    "hour": 5,
+    "weather_code": 1,
+    "pop": 58,
+    "precipitation_mm": 0.0,
+    "tmp": 0.5
+   },
+   {
+    "hour": 6,
+    "weather_code": 1,
+    "pop": 37,
+    "precipitation_mm": 0.0,
+    "tmp": 0.4
+   },
+   {
+    "hour": 7,
+    "weather_code": 1,
+    "pop": 22,
+    "precipitation_mm": 0.0,
+    "tmp": 0.3
+   },
+   {
+    "hour": 8,
+    "weather_code": 0,
+    "pop": 9,
+    "precipitation_mm": 0.0,
+    "tmp": -0.0
+   },
+   {
+    "hour": 9,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 1.0
+   },
+   {
+    "hour": 10,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 2.4
+   },
+   {
+    "hour": 11,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 3.8
+   },
+   {
+    "hour": 12,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.2
+   },
+   {
+    "hour": 13,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.2
+   },
+   {
+    "hour": 14,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.8
+   },
+   {
+    "hour": 15,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.8
+   },
+   {
+    "hour": 16,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.4
+   },
+   {
+    "hour": 17,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.9
+   },
+   {
+    "hour": 18,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 2.9
+   },
+   {
+    "hour": 19,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 1.5
+   },
+   {
+    "hour": 20,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 0.7
+   },
+   {
+    "hour": 21,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 0.1
+   },
+   {
+    "hour": 22,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": -0.6
+   },
+   {
+    "hour": 23,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": -0.6
+   }
+  ],
+  "거제": [
+   {
+    "hour": 0,
+    "weather_code": 61,
+    "pop": 98,
+    "precipitation_mm": 1.8,
+    "tmp": 2.0
+   },
+   {
+    "hour": 1,
+    "weather_code": 61,
+    "pop": 100,
+    "precipitation_mm": 2.1,
+    "tmp": 2.2
+   },
+   {
+    "hour": 2,
+    "weather_code": 55,
+    "pop": 99,
+    "precipitation_mm": 1.1,
+    "tmp": 2.1
+   },
+   {
+    "hour": 3,
+    "weather_code": 53,
+    "pop": 92,
+    "precipitation_mm": 0.6,
+    "tmp": 2.0
+   },
+   {
+    "hour": 4,
+    "weather_code": 51,
+    "pop": 72,
+    "precipitation_mm": 0.4,
+    "tmp": 1.9
+   },
+   {
+    "hour": 5,
+    "weather_code": 51,
+    "pop": 46,
+    "precipitation_mm": 0.1,
+    "tmp": 1.8
+   },
+   {
+    "hour": 6,
+    "weather_code": 1,
+    "pop": 24,
+    "precipitation_mm": 0.0,
+    "tmp": 2.1
+   },
+   {
+    "hour": 7,
+    "weather_code": 1,
+    "pop": 12,
+    "precipitation_mm": 0.0,
+    "tmp": 2.1
+   },
+   {
+    "hour": 8,
+    "weather_code": 1,
+    "pop": 5,
+    "precipitation_mm": 0.0,
+    "tmp": 1.9
+   },
+   {
+    "hour": 9,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 2.2
+   },
+   {
+    "hour": 10,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 3.0
+   },
+   {
+    "hour": 11,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.0
+   },
+   {
+    "hour": 12,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.0
+   },
+   {
+    "hour": 13,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.9
+   },
+   {
+    "hour": 14,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.7
+   },
+   {
+    "hour": 15,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 7.0
+   },
+   {
+    "hour": 16,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.8
+   },
+   {
+    "hour": 17,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 6.1
+   },
+   {
+    "hour": 18,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.2
+   },
+   {
+    "hour": 19,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.5
+   },
+   {
+    "hour": 20,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.1
+   },
+   {
+    "hour": 21,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 3.7
+   },
+   {
+    "hour": 22,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 3.2
+   },
+   {
+    "hour": 23,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 2.9
+   }
+  ]
+ },
+ "generated_at": "2026-12-21T05:15:59.728767+09:00"
+}
