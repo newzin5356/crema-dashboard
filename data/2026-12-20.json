@@ -5,7 +5,7 @@
   "cities": [
    {
     "name": "창원",
-    "temp": "6°",
+    "temp": "3°",
     "condition": "구름많음",
     "high": "6°",
     "low": "-1°",
@@ -16,14 +16,14 @@
     "temp": "5°",
     "condition": "구름많음",
     "high": "6°",
-    "low": "1°",
-    "note": "22~23시 비 가장 강할 전망"
+    "low": "2°",
+    "note": "23~24시 비 가장 강할 전망"
    }
   ],
-  "main_news": "‘曺 탄핵심판’ 국회 대리인단에 한동수 등 9명",
+  "main_news": "日, ‘5년간 방위비 계약 70조엔’ 부각",
   "headlines": [
-   "K리그1 강원, 2027시즌 코칭스태프 선임 완료",
-   "‘조희대 탄핵 의견수렴’ 대전 한남대 학생총회 무산"
+   "14년 만에 캄코시티 2천132억 회수",
+   "중고거래서 여성 흉기로 위협·폭행한 40대, 숨진채 발견"
   ],
   "fx": {
    "usd": {
@@ -45,7 +45,7 @@
    "change_pct": 0.7208480565371097,
    "date": "12/18"
   },
-  "generated": "12/20 13:19 기준",
+  "generated": "12/20 19:07 기준",
   "quote": {
    "text": "어둠은 어둠을 몰아낼 수 없고, 오직 빛만이 할 수 있다.",
    "attribution": "— 마틴 루서 킹"
@@ -118,108 +118,108 @@
    },
    {
     "hour": 9,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 35,
     "precipitation_mm": 0.0,
-    "tmp": 0.0
+    "tmp": 0.1
    },
    {
     "hour": 10,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 27,
     "precipitation_mm": 0.0,
-    "tmp": 1.4
+    "tmp": 1.2
    },
    {
     "hour": 11,
     "weather_code": 2,
     "pop": 16,
     "precipitation_mm": 0.0,
-    "tmp": 2.4
+    "tmp": 2.3
    },
    {
     "hour": 12,
     "weather_code": 2,
     "pop": 14,
     "precipitation_mm": 0.0,
-    "tmp": 4.0
+    "tmp": 3.6
    },
    {
     "hour": 13,
-    "weather_code": 3,
+    "weather_code": 2,
     "pop": 30,
     "precipitation_mm": 0.0,
-    "tmp": 5.3
+    "tmp": 4.1
    },
    {
     "hour": 14,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 56,
     "precipitation_mm": 0.0,
-    "tmp": 5.7
+    "tmp": 5.0
    },
    {
     "hour": 15,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 75,
     "precipitation_mm": 0.0,
-    "tmp": 5.7
+    "tmp": 5.5
    },
    {
     "hour": 16,
     "weather_code": 2,
     "pop": 80,
     "precipitation_mm": 0.0,
-    "tmp": 5.5
+    "tmp": 5.2
    },
    {
     "hour": 17,
-    "weather_code": 3,
+    "weather_code": 2,
     "pop": 79,
     "precipitation_mm": 0.0,
-    "tmp": 4.7
+    "tmp": 4.4
    },
    {
     "hour": 18,
     "weather_code": 3,
     "pop": 78,
     "precipitation_mm": 0.0,
-    "tmp": 4.2
+    "tmp": 3.8
    },
    {
     "hour": 19,
     "weather_code": 2,
     "pop": 81,
     "precipitation_mm": 0.0,
-    "tmp": 3.5
+    "tmp": 3.3
    },
    {
     "hour": 20,
-    "weather_code": 51,
+    "weather_code": 3,
     "pop": 85,
-    "precipitation_mm": 0.1,
-    "tmp": 1.9
+    "precipitation_mm": 0.0,
+    "tmp": 2.8
    },
    {
     "hour": 21,
-    "weather_code": 53,
+    "weather_code": 51,
     "pop": 88,
-    "precipitation_mm": 0.9,
-    "tmp": 0.9
+    "precipitation_mm": 0.1,
+    "tmp": 1.7
    },
    {
     "hour": 22,
-    "weather_code": 55,
+    "weather_code": 53,
     "pop": 91,
-    "precipitation_mm": 1.0,
-    "tmp": 0.8
+    "precipitation_mm": 0.8,
+    "tmp": 0.9
    },
    {
     "hour": 23,
-    "weather_code": 61,
+    "weather_code": 55,
     "pop": 93,
-    "precipitation_mm": 1.6,
-    "tmp": 0.5
+    "precipitation_mm": 1.1,
+    "tmp": 0.8
    }
   ],
   "거제": [
@@ -288,59 +288,59 @@
    },
    {
     "hour": 9,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 41,
     "precipitation_mm": 0.0,
     "tmp": 2.1
    },
    {
     "hour": 10,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 31,
     "precipitation_mm": 0.0,
-    "tmp": 3.1
+    "tmp": 2.8
    },
    {
     "hour": 11,
     "weather_code": 2,
     "pop": 16,
     "precipitation_mm": 0.0,
-    "tmp": 4.1
+    "tmp": 3.9
    },
    {
     "hour": 12,
     "weather_code": 2,
     "pop": 10,
     "precipitation_mm": 0.0,
-    "tmp": 5.0
+    "tmp": 4.0
    },
    {
     "hour": 13,
-    "weather_code": 2,
+    "weather_code": 3,
     "pop": 20,
     "precipitation_mm": 0.0,
-    "tmp": 5.3
+    "tmp": 4.1
    },
    {
     "hour": 14,
     "weather_code": 2,
     "pop": 38,
     "precipitation_mm": 0.0,
-    "tmp": 5.5
+    "tmp": 4.6
    },
    {
     "hour": 15,
-    "weather_code": 51,
+    "weather_code": 1,
     "pop": 53,
-    "precipitation_mm": 0.1,
-    "tmp": 5.4
+    "precipitation_mm": 0.0,
+    "tmp": 5.3
    },
    {
     "hour": 16,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 60,
     "precipitation_mm": 0.0,
-    "tmp": 5.7
+    "tmp": 5.6
    },
    {
     "hour": 17,
@@ -351,47 +351,47 @@
    },
    {
     "hour": 18,
-    "weather_code": 51,
+    "weather_code": 2,
     "pop": 67,
-    "precipitation_mm": 0.1,
-    "tmp": 4.7
+    "precipitation_mm": 0.0,
+    "tmp": 5.0
    },
    {
     "hour": 19,
-    "weather_code": 51,
+    "weather_code": 2,
     "pop": 73,
-    "precipitation_mm": 0.3,
-    "tmp": 3.8
+    "precipitation_mm": 0.0,
+    "tmp": 4.6
    },
    {
     "hour": 20,
-    "weather_code": 51,
+    "weather_code": 2,
     "pop": 80,
-    "precipitation_mm": 0.4,
-    "tmp": 2.7
+    "precipitation_mm": 0.0,
+    "tmp": 4.2
    },
    {
     "hour": 21,
-    "weather_code": 55,
+    "weather_code": 51,
     "pop": 84,
-    "precipitation_mm": 1.2,
-    "tmp": 1.9
+    "precipitation_mm": 0.1,
+    "tmp": 3.1
    },
    {
     "hour": 22,
-    "weather_code": 61,
+    "weather_code": 51,
     "pop": 86,
-    "precipitation_mm": 1.5,
-    "tmp": 1.5
+    "precipitation_mm": 0.4,
+    "tmp": 2.3
    },
    {
     "hour": 23,
-    "weather_code": 61,
+    "weather_code": 55,
     "pop": 85,
-    "precipitation_mm": 1.5,
-    "tmp": 1.4
+    "precipitation_mm": 1.0,
+    "tmp": 2.2
    }
   ]
  },
- "generated_at": "2026-12-20T13:19:54.721568+09:00"
+ "generated_at": "2026-12-20T19:07:08.346384+09:00"
 }
