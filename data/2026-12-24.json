@@ -5,34 +5,34 @@
   "cities": [
    {
     "name": "창원",
-    "temp": "11°",
-    "condition": "맑음",
-    "high": "11°",
+    "temp": "7°",
+    "condition": "흐림",
+    "high": "12°",
     "low": "0°",
     "note": "비 소식 없어요 · 오후 맑음"
    },
    {
     "name": "거제",
-    "temp": "11°",
-    "condition": "맑음",
-    "high": "11°",
+    "temp": "9°",
+    "condition": "흐림",
+    "high": "12°",
     "low": "5°",
     "note": "비 소식 없어요 · 오후 맑음"
    }
   ],
-  "main_news": "‘사형선고’ 방글라 전 총리, 26일 육로 귀국 계획",
+  "main_news": "제주 ‘공공기관 1곳 이전’ 반발에",
   "headlines": [
-   "아차산서 정미년 첫 일출 감상을",
-   "팬스타, 내년 부산 출발 전세 크루즈에 8만6천t급 선박 투입"
+   "튀르키예, ‘메이드인 유럽’ 맞불",
+   "EU, 세르비아에 러시아인 신속 시민권 부여 중단해야"
   ],
   "fx": {
    "usd": {
-    "value": 1336.1,
-    "change": -2.4
+    "value": 1335.4,
+    "change": -3.1
    },
    "jpy100": {
-    "value": 825.93,
-    "change": -1.43
+    "value": 824.45,
+    "change": -2.91
    },
    "base_date": "12월 24일",
    "date_short": "12/24",
@@ -45,7 +45,7 @@
    "change_pct": 1.884431933693026,
    "date": "12/23"
   },
-  "generated": "12/24 13:31 기준",
+  "generated": "12/24 19:22 기준",
   "quote": {
    "text": "희망은 깨어 있는 자의 꿈이다.",
    "attribution": "— 아리스토텔레스"
@@ -121,105 +121,105 @@
     "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 1.9
+    "tmp": 2.1
    },
    {
     "hour": 10,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.0
+    "tmp": 5.2
    },
    {
     "hour": 11,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.2
+    "tmp": 7.4
    },
    {
     "hour": 12,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 8.9
+    "tmp": 9.4
    },
    {
     "hour": 13,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 10.2
+    "tmp": 10.6
    },
    {
     "hour": 14,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 11.1
-   },
-   {
-    "hour": 15,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
     "tmp": 11.4
    },
    {
-    "hour": 16,
-    "weather_code": 1,
+    "hour": 15,
+    "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 11.1
+    "tmp": 11.7
+   },
+   {
+    "hour": 16,
+    "weather_code": 0,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 11.5
    },
    {
     "hour": 17,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 9.7
+    "tmp": 10.2
    },
    {
     "hour": 18,
     "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.9
+    "tmp": 7.7
    },
    {
     "hour": 19,
     "weather_code": 3,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.0
+    "tmp": 6.6
    },
    {
     "hour": 20,
     "weather_code": 3,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.1
+    "tmp": 6.7
    },
    {
     "hour": 21,
-    "weather_code": 3,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.7
+    "tmp": 5.9
    },
    {
     "hour": 22,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 5,
     "precipitation_mm": 0.0,
-    "tmp": 5.7
+    "tmp": 6.1
    },
    {
     "hour": 23,
     "weather_code": 2,
     "pop": 13,
     "precipitation_mm": 0.0,
-    "tmp": 5.5
+    "tmp": 5.6
    }
   ],
   "거제": [
@@ -288,7 +288,7 @@
    },
    {
     "hour": 9,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
     "tmp": 6.2
@@ -298,11 +298,11 @@
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.8
+    "tmp": 8.0
    },
    {
     "hour": 11,
-    "weather_code": 0,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
     "tmp": 8.9
@@ -312,46 +312,46 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 9.7
+    "tmp": 10.1
    },
    {
     "hour": 13,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 10.5
+    "tmp": 10.9
    },
    {
     "hour": 14,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 11.1
+    "tmp": 11.5
    },
    {
     "hour": 15,
-    "weather_code": 1,
+    "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 11.3
+    "tmp": 11.6
    },
    {
     "hour": 16,
-    "weather_code": 1,
+    "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 11.0
+    "tmp": 11.3
    },
    {
     "hour": 17,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 9.8
+    "tmp": 10.1
    },
    {
     "hour": 18,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
     "tmp": 8.8
@@ -361,37 +361,37 @@
     "weather_code": 3,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 8.7
+    "tmp": 8.8
    },
    {
     "hour": 20,
-    "weather_code": 3,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 8.9
+    "tmp": 9.6
    },
    {
     "hour": 21,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 9.2
+    "tmp": 9.3
    },
    {
     "hour": 22,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 9,
     "precipitation_mm": 0.0,
-    "tmp": 9.2
+    "tmp": 9.1
    },
    {
     "hour": 23,
     "weather_code": 2,
     "pop": 22,
     "precipitation_mm": 0.0,
-    "tmp": 8.9
+    "tmp": 8.6
    }
   ]
  },
- "generated_at": "2026-12-24T13:31:36.598197+09:00"
+ "generated_at": "2026-12-24T19:22:10.401884+09:00"
 }
