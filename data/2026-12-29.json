@@ -5,7 +5,7 @@
   "cities": [
    {
     "name": "창원",
-    "temp": "5°",
+    "temp": "-1°",
     "condition": "맑음",
     "high": "5°",
     "low": "-4°",
@@ -13,26 +13,26 @@
    },
    {
     "name": "거제",
-    "temp": "5°",
+    "temp": "3°",
     "condition": "맑음",
     "high": "6°",
     "low": "0°",
     "note": "비 소식 없어요 · 오후 맑음"
    }
   ],
-  "main_news": "K리그1 복귀 수원, ‘이정효 애제자’ 정호연 완전이적 영입",
+  "main_news": "김민진·이강원, 러시아 야콥슨 발레단 수석무용수 입단",
   "headlines": [
-   "- 14:30",
-   "국힘 지방세법 등 일몰법 5건은 모레 자정까지 필버 진행"
+   "국회 찾은 고등학생들 대법원장 탄핵 반대",
+   "크렘린 공습 통보 못 받아"
   ],
   "fx": {
    "usd": {
-    "value": 1329.1,
-    "change": -10.9
+    "value": 1330.5,
+    "change": -9.5
    },
    "jpy100": {
-    "value": 816.9,
-    "change": -6.55
+    "value": 817.71,
+    "change": -5.74
    },
    "base_date": "12월 29일",
    "date_short": "12/29",
@@ -45,7 +45,7 @@
    "change_pct": -5.148122762927428,
    "date": "12/28"
   },
-  "generated": "12/29 14:36 기준",
+  "generated": "12/29 19:25 기준",
   "quote": {
    "text": "새벽이 오기 전이 가장 어둡다.",
    "attribution": "— 영국 속담"
@@ -142,28 +142,28 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 3.1
+    "tmp": 3.3
    },
    {
     "hour": 13,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 3.9
+    "tmp": 4.1
    },
    {
     "hour": 14,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.6
+    "tmp": 4.8
    },
    {
     "hour": 15,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.1
+    "tmp": 5.2
    },
    {
     "hour": 16,
@@ -198,14 +198,14 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": -0.5
+    "tmp": -0.8
    },
    {
     "hour": 21,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": -0.6
+    "tmp": -0.9
    },
    {
     "hour": 22,
@@ -219,7 +219,7 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": -2.7
+    "tmp": -2.3
    }
   ],
   "거제": [
@@ -312,70 +312,70 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 3.5
+    "tmp": 3.9
    },
    {
     "hour": 13,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.2
+    "tmp": 4.7
    },
    {
     "hour": 14,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.9
+    "tmp": 5.3
    },
    {
     "hour": 15,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.5
+    "tmp": 5.8
    },
    {
     "hour": 16,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.0
+    "tmp": 6.1
    },
    {
     "hour": 17,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.5
+    "tmp": 5.4
    },
    {
     "hour": 18,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.2
+    "tmp": 4.1
    },
    {
     "hour": 19,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 3.2
+    "tmp": 3.0
    },
    {
     "hour": 20,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.4
+    "tmp": 2.3
    },
    {
     "hour": 21,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.0
+    "tmp": 1.9
    },
    {
     "hour": 22,
@@ -393,5 +393,5 @@
    }
   ]
  },
- "generated_at": "2026-12-29T14:36:04.329646+09:00"
+ "generated_at": "2026-12-29T19:25:34.043562+09:00"
 }
