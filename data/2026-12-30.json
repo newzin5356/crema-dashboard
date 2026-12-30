@@ -5,34 +5,34 @@
   "cities": [
    {
     "name": "창원",
-    "temp": "7°",
-    "condition": "맑음",
-    "high": "7°",
+    "temp": "4°",
+    "condition": "구름많음",
+    "high": "8°",
     "low": "-5°",
-    "note": "비 소식 없어요 · 오후 맑음"
+    "note": "비 소식 없어요 · 오후 구름많음"
    },
    {
     "name": "거제",
-    "temp": "8°",
+    "temp": "6°",
     "condition": "맑음",
     "high": "8°",
     "low": "-1°",
     "note": "비 소식 없어요 · 오후 맑음"
    }
   ],
-  "main_news": "트럼프 쿠바와 좋은 대화중",
+  "main_news": "충남대 평의원회 ‘공주대 통합’ 또 부결",
   "headlines": [
-   "전남광주 고물상서 화재…불 끄던 직원 다쳐",
-   "프로야구 NC, 박건우와 4년 총액 60억원에 비FA 다년계약"
+   "장한나 예술의전당 키우는 것이 내 임무",
+   "YTN ‘유진 체제’ 2년10개월 만에 원점"
   ],
   "fx": {
    "usd": {
-    "value": 1334.8,
-    "change": 1.8
+    "value": 1333.0,
+    "change": 0.0
    },
    "jpy100": {
-    "value": 820.45,
-    "change": 1.23
+    "value": 820.46,
+    "change": 1.24
    },
    "base_date": "12월 30일",
    "date_short": "12/30",
@@ -45,7 +45,7 @@
    "change_pct": -4.488157366519473,
    "date": "12/29"
   },
-  "generated": "12/30 13:35 기준",
+  "generated": "12/30 19:21 기준",
   "quote": {
    "text": "구름 위에는 언제나 태양이 있다.",
    "attribution": "— 영국 속담"
@@ -121,105 +121,105 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": -3.1
+    "tmp": -2.9
    },
    {
     "hour": 10,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 0.1
+    "tmp": 0.2
    },
    {
     "hour": 11,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 2.5
+    "tmp": 2.6
    },
    {
     "hour": 12,
-    "weather_code": 0,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.6
+    "tmp": 4.7
    },
    {
     "hour": 13,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.3
+    "tmp": 6.1
    },
    {
     "hour": 14,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.2
+    "tmp": 7.1
    },
    {
     "hour": 15,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.4
+    "tmp": 7.6
    },
    {
     "hour": 16,
     "weather_code": 3,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.8
+    "tmp": 7.3
    },
    {
     "hour": 17,
-    "weather_code": 1,
+    "weather_code": 3,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.3
+    "tmp": 6.2
    },
    {
     "hour": 18,
-    "weather_code": 2,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 4.2
+    "tmp": 5.2
    },
    {
     "hour": 19,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 4.5
+   },
+   {
+    "hour": 20,
+    "weather_code": 2,
+    "pop": 1,
     "precipitation_mm": 0.0,
     "tmp": 3.6
    },
    {
-    "hour": 20,
-    "weather_code": 1,
-    "pop": 1,
-    "precipitation_mm": 0.0,
-    "tmp": 3.2
-   },
-   {
     "hour": 21,
-    "weather_code": 1,
+    "weather_code": 3,
     "pop": 2,
     "precipitation_mm": 0.0,
-    "tmp": 3.5
+    "tmp": 4.1
    },
    {
     "hour": 22,
-    "weather_code": 3,
+    "weather_code": 2,
     "pop": 4,
     "precipitation_mm": 0.0,
-    "tmp": 3.2
+    "tmp": 3.7
    },
    {
     "hour": 23,
     "weather_code": 1,
     "pop": 7,
     "precipitation_mm": 0.0,
-    "tmp": 2.9
+    "tmp": 2.8
    }
   ],
   "거제": [
@@ -291,14 +291,14 @@
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 0.5
+    "tmp": 0.6
    },
    {
     "hour": 10,
     "weather_code": 0,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 3.0
+    "tmp": 3.1
    },
    {
     "hour": 11,
@@ -309,89 +309,89 @@
    },
    {
     "hour": 12,
-    "weather_code": 0,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.6
+    "tmp": 6.8
    },
    {
     "hour": 13,
-    "weather_code": 0,
+    "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.4
+    "tmp": 7.6
    },
    {
     "hour": 14,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.7
+    "tmp": 7.9
    },
    {
     "hour": 15,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.8
+    "tmp": 8.0
    },
    {
     "hour": 16,
-    "weather_code": 1,
+    "weather_code": 2,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 7.4
+    "tmp": 7.5
    },
    {
     "hour": 17,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 6.5
+    "tmp": 6.6
    },
    {
     "hour": 18,
-    "weather_code": 2,
+    "weather_code": 3,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.8
+    "tmp": 5.6
    },
    {
     "hour": 19,
     "weather_code": 1,
     "pop": 0,
     "precipitation_mm": 0.0,
-    "tmp": 5.4
+    "tmp": 5.6
    },
    {
     "hour": 20,
-    "weather_code": 2,
+    "weather_code": 3,
     "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 5.1
-   },
-   {
-    "hour": 21,
-    "weather_code": 1,
-    "pop": 0,
-    "precipitation_mm": 0.0,
-    "tmp": 5.3
-   },
-   {
-    "hour": 22,
-    "weather_code": 1,
-    "pop": 1,
     "precipitation_mm": 0.0,
     "tmp": 5.4
    },
    {
-    "hour": 23,
+    "hour": 21,
+    "weather_code": 3,
+    "pop": 0,
+    "precipitation_mm": 0.0,
+    "tmp": 5.8
+   },
+   {
+    "hour": 22,
     "weather_code": 2,
+    "pop": 1,
+    "precipitation_mm": 0.0,
+    "tmp": 6.1
+   },
+   {
+    "hour": 23,
+    "weather_code": 1,
     "pop": 2,
     "precipitation_mm": 0.0,
-    "tmp": 5.9
+    "tmp": 6.6
    }
   ]
  },
- "generated_at": "2026-12-30T13:35:17.746992+09:00"
+ "generated_at": "2026-12-30T19:21:20.159439+09:00"
 }
