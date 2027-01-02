@@ -1,11 +1,11 @@
 {
  "usd": {
-  "value": 1334.0,
-  "change": -2.5
+  "value": 1336.0,
+  "change": -0.5
  },
  "jpy100": {
-  "value": 818.51,
-  "change": -4.46
+  "value": 819.73,
+  "change": -3.24
  },
- "base_date_iso": "2027-01-01"
+ "base_date_iso": "2027-01-02"
 }
